@@ -1,0 +1,64 @@
+.body {
+  background-color: #c9ffe5;
+  display: flex;
+  justify-content: center;
+  padding-top: 2%;
+}
+
+.h1 {
+  color: blueviolet;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  letter-spacing: 4px;
+}
+.input-txt,
+.input-btn {
+  font-size: 20px;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: blueviolet;
+  color: white;
+  border: none;
+}
+.input-txt:focus {
+  outline-color: #c9ffe5;
+}
+.input-txt::placeholder {
+  color: rgba(255, 255, 255, 0.415);
+  font-style: italic;
+}
+
+.input-btn {
+  padding: 17px;
+  margin-left: 20px;
+}
+
+.input-btn:hover {
+  cursor: pointer;
+}
+.input-btn:active {
+  box-shadow:
+    2px 2px 2px blueviolet,
+    -2px -2px 2px blueviolet;
+}
+.list-input-container {
+  display: flex;
+  justify-content: center;
+}
+
+.list li {
+  color: rgb(50, 18, 80);
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.edit,
+.done {
+  font-size: 12px;
+  margin-left: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.edit:hover,
+.done:hover {
+  cursor: pointer;
+}
